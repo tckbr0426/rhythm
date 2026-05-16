@@ -1,0 +1,6 @@
+{
+  "name": "4/4 Rhythm Master",
+  "description": "Learn 4/4 time signatures by building 1-measure rhythms with notes and rests. Features real-time BPM control and audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
